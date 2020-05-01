@@ -4,6 +4,7 @@
   * QuantumRegister
   * Qubit
   * Measurement
+* Quantum Gates
 * [QASM Transpiler](https://github.com/Htraez/ExeQu/wiki/QASM-Transpiler)
 * [Examples](https://github.com/Htraez/ExeQu/wiki/Examples)
   * [Deutsch's Algorithm](https://github.com/Htraez/ExeQu/wiki/Deutsch's-Algorithm)
