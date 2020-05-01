@@ -1,4 +1,4 @@
-* [Getting Started](https://github.com/Htraez/ExeQu/wiki/Getting-Started)
+* [Getting Started](https://github.com/Htraez/ExeQu/wiki)
 * [Circuit Composer](https://github.com/Htraez/ExeQu/wiki/Circuit-Composer)
   * Circuit
   * QuantumRegister
